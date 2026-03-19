@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodo Sax | Saxofonista Profesional</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0a0a0a;
+  color: #eaeaea;
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+nav img {
+  height: 50px;
+}
+
+nav a {
+  color: #c9a74d;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+              url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4') center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5em;
+}
+
+.hero p {
+  color: #c9a74d;
+  font-size: 1.2em;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: 1px solid #c9a74d;
+  color: #c9a74d;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #c9a74d;
+  color: black;
+}
+
+/* SECCIONES */
+section {
+  padding: 90px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+.line {
+  width: 50px;
+  height: 2px;
+  background: #c9a74d;
+  margin: 10px auto 30px;
+}
+
+/* GALERÍA */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* VIDEO */
+.video iframe {
+  width: 100%;
+  height: 400px;
+}
+
+/* TESTIMONIOS */
+.testimonial {
+  font-style: italic;
+  margin: 20px 0;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <img src="logo.png">
+  <div>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Rodolfo Madrid</h1>
+  <p>Experiencias musicales elegantes 🎷</p>
+  <a href="https://wa.me/507XXXXXXXX" class="btn">Reservar ahora</a>
+</div>
+
+<section id="sobre">
+  <h2>Sobre mí</h2>
+  <div class="line"></div>
+  <p>
+    Saxofonista profesional especializado en eventos exclusivos.
+    He participado en festivales de alto nivel y ofrezco experiencias musicales únicas.
+  </p>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="line"></div>
+  <p>
+    • Bodas elegantes<br>
+    • Eventos corporativos<br>
+    • Shows en vivo con saxofón<br>
+    • Ambientación musical premium
+  </p>
+</section>
+
+<section id="galeria">
+  <h2>Galería</h2>
+  <div class="line"></div>
+  <div class="gallery">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+  </div>
+</section>
+
+<section class="video">
+  <h2>Video</h2>
+  <div class="line"></div>
+  <iframe src="https://www.youtube.com/embed/TU_VIDEO"></iframe>
+</section>
+
+<section>
+  <h2>Testimonios</h2>
+  <div class="line"></div>
+  <p class="testimonial">“Increíble presentación, elegante y profesional.”</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="line"></div>
+  <p>WhatsApp: +507 XXXXXXXX</p>
+</section>
+
+<a href="https://wa.me/507XXXXXXXX" class="whatsapp">💬</a>
+
+</body>
+</html>
